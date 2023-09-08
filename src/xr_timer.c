@@ -373,6 +373,7 @@ void rdkx_timer_list_remove(rdkx_timer_obj_t *obj, rdkx_timer_id_t timer_id) {
          next->next     = NULL;
          break;
       }
+      prev = next;
       next = next->next;
    }
 }
